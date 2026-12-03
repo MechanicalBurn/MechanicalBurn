@@ -12,7 +12,8 @@ $\color{#F1EFE5}\text{ 6ノ11 }$ , $\color{#EFA0C3}\text{ 17 }$
 $\color{#EFA0C3}\text{ Baekho ⸝⸝ Tiger }$ ⋮ $\color{#F1EFE5}\text{ AnyノHeノThey }$
 <p align="center">
 <img src="https://64.media.tumblr.com/fca0a35dd97dd4788c100367cf51831b/a214ba2707bdfb07-1b/s100x200/1135b53ebd90cb70377dd2c6287ebea939fcec0b.pnj" alt="Demo GIF" width="100" /> <img src="https://i.postimg.cc/Bvm2LntM/Untitled437-20261202010358.png" alt="Demo GIF" width="100" /> 
- 
+
+ <p align="center">
 $\color{#F1EFE5}\text{ C+H Always Encouraged}$ ⸝ $\color{#EFA0C3}\text{ W2int Pref, Usually Busy}$
 
 <p align="center">
