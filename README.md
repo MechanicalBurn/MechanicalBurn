@@ -29,7 +29,8 @@ $\color{#EFA0C3}\text{ Bmf }$ ⋮ $\color{#F1EFE5}\text{ Friendly little critter
 
 <p align="center">
 $\color{#F1EFE5}\text{ Ships Int Freely }$ ⋮ $\color{#EFA0C3}\text{ Rp is Welcomed }$
-$\color{#EFA0C3}\text{ Probelmatic Ships ノ Rps  }$ $\color{#F1EFE5}\text{ Strictly Dni }$
+<p align="center">
+ $\color{#EFA0C3}\text{ Probelmatic Ships ノ Rps  }$ $\color{#F1EFE5}\text{ Strictly Dni }$
 
 <p align="center">
  <img src="https://64.media.tumblr.com/e5e166514bb0f4d631725acd826b4fc6/6a2559c0f6f86997-6e/s75x75_c1/e5187c841ddf26664abaf844aaa65ab234e33ba7.gifv" alt="Demo GIF" width="50" />    <img src="https://64.media.tumblr.com/91bf4bacebc3ad4632bc7c28443e8700/6a2559c0f6f86997-29/s75x75_c1/abd21119b370c7f14f0be3155821dff8e8e21482.gifv" alt="Demo GIF" width="50" /> <img src="https://64.media.tumblr.com/335d7aa35fb2e536e91ec443b52af36b/6a2559c0f6f86997-8f/s75x75_c1/0e2353ee9544a867238a30c41e216f9fc0ef9f5c.gifv" alt="Demo GIF" width="50" />   
