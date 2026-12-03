@@ -7,6 +7,7 @@
 
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cat+Paw&size=25&duration=2500&pause=1000&color=D34CA0&center=true&width=435&lines=%E2%80%98+My+greatest+Invention!++%E2%80%98;%E2%80%98+The+future+is+NOW+!+%E2%80%98+" alt="Typing SVG" /></a>
+ <p align="center">
 $\color{#F1EFE5}\text{ 6ノ11 }$ , $\color{#EFA0C3}\text{ 17 }$
 <p align="center">
 $\color{#EFA0C3}\text{ Baekho ⸝⸝ Tiger }$ ⋮ $\color{#F1EFE5}\text{ AnyノHeノThey }$
